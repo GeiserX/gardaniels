@@ -6,13 +6,17 @@ Daniel Habacuc Baños Martínez (Gardaniel's), NIF [NIF], [Domicilio], Cartagena
 
 ## Qué datos y para qué
 
-Esta web usa Umami, alojado en un servidor propio, para contar las visitas sin cookies. El sitio no tiene formularios. Si nos llamas, nos escribes por WhatsApp o nos mandas un correo, usaremos tu nombre, tu teléfono o tu correo y lo que nos cuentes solo para responderte, darte presupuesto y, si nos contratas, prestarte el servicio y facturarlo.
+Usamos Umami, alojado en un servidor propio, para medir el uso de la web sin cookies. Registra las páginas vistas, el sitio de procedencia, el tipo de dispositivo y el país. La analítica no recoge nombres, correos ni otros datos que te identifiquen directamente. Umami usa la dirección IP para calcular las estadísticas y no la guarda en sus registros de analítica.
+
+El sitio no tiene formularios. Si nos llamas, nos escribes por WhatsApp o nos mandas un correo, usaremos tu nombre, tu teléfono o tu correo y lo que nos cuentes solo para responderte, darte presupuesto y, si nos contratas, prestarte el servicio y facturarlo.
 
 ## Base legal
 
 Atender tu petición de información o presupuesto (medidas precontractuales, art. 6.1.b del RGPD) y, si nos contratas, la ejecución del contrato y el cumplimiento de nuestras obligaciones fiscales (art. 6.1.c).
 
 ## Cuánto tiempo
+
+Conservamos los datos de analítica durante un máximo de 24 meses. Después los eliminamos.
 
 Mientras dure la relación y, después, el tiempo que exija la ley (por ejemplo, la normativa fiscal).
 

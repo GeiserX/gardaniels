@@ -1,6 +1,6 @@
 const ids = {
   "gardaniels2.geiser.cloud": "243e50e2-dd7b-42d0-969e-3909903c64e6",
-  "geiserx.github.io": "a8721a86-d29b-42ca-b38e-fb0d7c158dc6",
+  "geiserx.github.io": "57b46f63-b44d-4953-ab62-b0fbdaf87066",
 };
 const host = window.location.hostname;
 const id = Object.hasOwn(ids, host) ? ids[host] : undefined;

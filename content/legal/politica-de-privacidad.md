@@ -12,6 +12,10 @@ El sitio no tiene formularios. Si nos llamas, nos escribes por WhatsApp o nos ma
 
 ## Base legal
 
+Nuestro interés legítimo en medir las visitas de forma agregada para gestionar y mejorar la web (art. 6.1.f del RGPD) es la base de la analítica. No creamos perfiles ni compartimos datos de analítica con terceros.
+
+Esta medición no usa cookies ni guarda información en tu dispositivo. Por eso no necesita un aviso de consentimiento para la analítica (art. 22.2 de la LSSI).
+
 Atender tu petición de información o presupuesto (medidas precontractuales, art. 6.1.b del RGPD) y, si nos contratas, la ejecución del contrato y el cumplimiento de nuestras obligaciones fiscales (art. 6.1.c).
 
 ## Cuánto tiempo

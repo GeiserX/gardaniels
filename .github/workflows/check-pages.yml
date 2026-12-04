@@ -1,0 +1,25 @@
+name: Check Pages
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  check-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check that each preview can load its visit counter
+        run: |
+          python3 - <<'PYTHON'
+          from pathlib import Path
+
+          assert 'https://umami.geiser.cloud/script.js' in Path('index.html').read_text()
+          for proposal in Path('propuestas').iterdir():
+              tracker = (proposal / 'analytics.js').read_text()
+              assert f'gardaniels{proposal.name}.geiser.cloud' in tracker
+              assert 'geiserx.github.io' in tracker
+              for page in proposal.glob('*.html'):
+                  assert 'src="./analytics.js"' in page.read_text(), page
+          PYTHON

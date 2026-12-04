@@ -110,4 +110,4 @@ Consúltanos sin compromiso. Llámanos, escríbenos por WhatsApp o mándanos un 
 
 ## Textos legales
 
-Ver `content/legal/`. La web nueva no usa cookies, ni analítica, ni formularios: el contacto va por teléfono, WhatsApp y correo.
+Ver `content/legal/`. La web cuenta las visitas con Umami, alojado en un servidor propio. No usa cookies ni formularios: el contacto va por teléfono, WhatsApp y correo.

@@ -6,7 +6,7 @@ Daniel Habacuc Baños Martínez (Gardaniel's), NIF [NIF], [Domicilio], Cartagena
 
 ## Qué datos y para qué
 
-Esta web no tiene formularios ni recoge datos por sí misma. Si nos llamas, nos escribes por WhatsApp o nos mandas un correo, usaremos tu nombre, tu teléfono o tu correo y lo que nos cuentes solo para responderte, darte presupuesto y, si nos contratas, prestarte el servicio y facturarlo.
+Esta web usa Umami, alojado en un servidor propio, para contar las visitas sin cookies. El sitio no tiene formularios. Si nos llamas, nos escribes por WhatsApp o nos mandas un correo, usaremos tu nombre, tu teléfono o tu correo y lo que nos cuentes solo para responderte, darte presupuesto y, si nos contratas, prestarte el servicio y facturarlo.
 
 ## Base legal
 

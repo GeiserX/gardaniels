@@ -11,7 +11,7 @@ The website of Gardaniel's, gardening and pool maintenance in Cartagena (Murcia)
 | `assets/marca/` | The logo. |
 | `propuestas/1`, `2`, `3` | Three design proposals. Once one is chosen it moves to the root and the others are deleted. |
 
-Each proposal is self-contained: its own fonts, images, CSS and legal pages, relative links only, and no third-party requests (no cookies, no analytics, no CDNs). Photo credits are in each proposal's `CREDITOS.md`.
+Each proposal is self-contained: its own fonts, images, CSS and legal pages, relative links only, and no cookies or CDNs. Self-hosted Umami counts visits to the published previews. Photo credits are in each proposal's `CREDITOS.md`.
 
 ## Preview locally
 

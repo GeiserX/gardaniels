@@ -1,5 +1,5 @@
 # Política de cookies
 
-Esta web no usa cookies, ni propias ni de terceros, ni herramientas de analítica o publicidad. Por eso no te pide que aceptes nada.
+Esta web usa Umami, alojado en un servidor propio, para contar las visitas sin cookies.
 
 Si en algún momento añadimos alguna, lo explicaremos aquí y te pediremos permiso antes de usarla.
